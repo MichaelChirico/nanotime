@@ -3,8 +3,10 @@
 	* R/nanoduration.R (seq.nanoduration): Correct delegation to
 	bit64's seq() method for compatibility with upcoming bit64 4.9.0
 	* R/nanotime.R (seq.nanotime): Do not forward NULL length.out /
-	along.with arguments to seq()
+	along.with arguments to seq(), and delegate from/to/length.out
+	directly to bit64's seq() now that bit64 >= 4.8.0 is required
 	* inst/tinytest/test_nanoduration.R: Expand seq() coverage
+	* inst/tinytest/test_nanotime.R: Add length.out=1 and from==to seq() tests
 
 2026-11-29  Dirk Eddelbuettel  <edd@debian.org>
 
